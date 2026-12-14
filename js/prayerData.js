@@ -4534,7 +4534,7 @@ var prayerData = {
     "2026-12-12": {
       "fajr_18": "5:55 AM",
       "fajr_na": "6:13 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "7:00 AM",
       "sunrise": "7:40 AM",
       "zuhr": "12:08 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4549,7 +4549,7 @@ var prayerData = {
     "2026-12-13": {
       "fajr_18": "5:56 AM",
       "fajr_na": "6:14 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "7:00 AM",
       "sunrise": "7:41 AM",
       "zuhr": "12:08 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4564,7 +4564,7 @@ var prayerData = {
     "2026-12-14": {
       "fajr_18": "5:57 AM",
       "fajr_na": "6:14 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:34 AM",
       "sunrise": "7:41 AM",
       "zuhr": "12:09 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4579,7 +4579,7 @@ var prayerData = {
     "2026-12-15": {
       "fajr_18": "5:57 AM",
       "fajr_na": "6:15 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:35 AM",
       "sunrise": "7:42 AM",
       "zuhr": "12:09 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4594,7 +4594,7 @@ var prayerData = {
     "2026-12-16": {
       "fajr_18": "5:58 AM",
       "fajr_na": "6:16 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:36 AM",
       "sunrise": "7:43 AM",
       "zuhr": "12:10 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4609,7 +4609,7 @@ var prayerData = {
     "2026-12-17": {
       "fajr_18": "5:59 AM",
       "fajr_na": "6:16 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:36 AM",
       "sunrise": "7:44 AM",
       "zuhr": "12:10 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4624,7 +4624,7 @@ var prayerData = {
     "2026-12-18": {
       "fajr_18": "5:59 AM",
       "fajr_na": "6:17 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:37 AM",
       "sunrise": "7:44 AM",
       "zuhr": "12:10 PM",
       "zuhr_iqamah": "1:45 PM",
@@ -4639,7 +4639,7 @@ var prayerData = {
     "2026-12-19": {
       "fajr_18": "6:00 AM",
       "fajr_na": "6:17 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "7:00 AM",
       "sunrise": "7:45 AM",
       "zuhr": "12:11 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4654,7 +4654,7 @@ var prayerData = {
     "2026-12-20": {
       "fajr_18": "6:00 AM",
       "fajr_na": "6:18 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "7:00 AM",
       "sunrise": "7:45 AM",
       "zuhr": "12:11 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4669,7 +4669,7 @@ var prayerData = {
     "2026-12-21": {
       "fajr_18": "6:01 AM",
       "fajr_na": "6:18 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:38 AM",
       "sunrise": "7:46 AM",
       "zuhr": "12:12 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4684,7 +4684,7 @@ var prayerData = {
     "2026-12-22": {
       "fajr_18": "6:01 AM",
       "fajr_na": "6:19 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:39 AM",
       "sunrise": "7:46 AM",
       "zuhr": "12:12 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4699,7 +4699,7 @@ var prayerData = {
     "2026-12-23": {
       "fajr_18": "6:02 AM",
       "fajr_na": "6:19 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:39 AM",
       "sunrise": "7:47 AM",
       "zuhr": "12:13 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4714,7 +4714,7 @@ var prayerData = {
     "2026-12-24": {
       "fajr_18": "6:02 AM",
       "fajr_na": "6:20 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:40 AM",
       "sunrise": "7:47 AM",
       "zuhr": "12:13 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4729,7 +4729,7 @@ var prayerData = {
     "2026-12-25": {
       "fajr_18": "6:02 AM",
       "fajr_na": "6:20 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "7:00 AM",
       "sunrise": "7:48 AM",
       "zuhr": "12:14 PM",
       "zuhr_iqamah": "1:45 PM",
@@ -4744,7 +4744,7 @@ var prayerData = {
     "2026-12-26": {
       "fajr_18": "6:03 AM",
       "fajr_na": "6:20 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "7:00 AM",
       "sunrise": "7:48 AM",
       "zuhr": "12:14 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4759,7 +4759,7 @@ var prayerData = {
     "2026-12-27": {
       "fajr_18": "6:03 AM",
       "fajr_na": "6:21 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "7:00 AM",
       "sunrise": "7:48 AM",
       "zuhr": "12:15 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4774,7 +4774,7 @@ var prayerData = {
     "2026-12-28": {
       "fajr_18": "6:03 AM",
       "fajr_na": "6:21 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:41 AM",
       "sunrise": "7:49 AM",
       "zuhr": "12:15 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4789,7 +4789,7 @@ var prayerData = {
     "2026-12-29": {
       "fajr_18": "6:04 AM",
       "fajr_na": "6:21 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:41 AM",
       "sunrise": "7:49 AM",
       "zuhr": "12:16 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4804,7 +4804,7 @@ var prayerData = {
     "2026-12-30": {
       "fajr_18": "6:04 AM",
       "fajr_na": "6:21 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:41 AM",
       "sunrise": "7:49 AM",
       "zuhr": "12:16 PM",
       "zuhr_iqamah": "12:45 PM",
@@ -4819,7 +4819,7 @@ var prayerData = {
     "2026-12-31": {
       "fajr_18": "6:04 AM",
       "fajr_na": "6:22 AM",
-      "fajr_iqamah": "6:45 AM",
+      "fajr_iqamah": "6:42 AM",
       "sunrise": "7:49 AM",
       "zuhr": "12:17 PM",
       "zuhr_iqamah": "12:45 PM",
