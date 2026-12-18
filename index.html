@@ -331,7 +331,7 @@
   .donut{
     width:88px;height:88px;border-radius:50%;flex-shrink:0;
     display:grid;place-items:center;position:relative;
-    background:conic-gradient(var(--mint) 0 46%, rgba(246,241,230,.12) 46% 100%);
+    background:conic-gradient(var(--mint) 0 41%, rgba(246,241,230,.12) 41% 100%);
   }
   .donut::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#0a2820}
   .donut .pct{position:relative;text-align:center;line-height:1}
@@ -612,6 +612,18 @@
     padding-left:24px;border-left:2px solid var(--gold);
   }
   .donate-quote small{display:block;margin-top:14px;font-size:13px;letter-spacing:.18em;color:rgba(246,241,230,.6);font-style:normal;text-transform:uppercase;font-family:"Hanken Grotesk",sans-serif}
+  /* LaunchGood campaign card */
+  .lg-card{
+    margin-top:72px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
+    background:linear-gradient(135deg,rgba(224,198,138,.14),rgba(246,241,230,.04));
+    border:1px solid rgba(224,198,138,.45);border-radius:8px;padding:32px 36px;
+  }
+  .lg-card .pay-logo{background:#00A86B;margin-bottom:14px}
+  .lg-card h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:32px;margin:0 0 8px;color:var(--cream)}
+  .lg-card p{margin:0;color:rgba(246,241,230,.75);font-size:15px;line-height:1.5;max-width:560px}
+  .lg-btn{display:inline-block;background:var(--gold);color:var(--ink);padding:16px 26px;border-radius:8px;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.12em;text-transform:uppercase;transition:background .2s,transform .2s;white-space:nowrap}
+  .lg-btn:hover{background:var(--gold-soft);transform:translateY(-1px)}
+  .lg-card + .pay-grid{margin-top:24px}
   .pay-grid{
     display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
     margin-top:72px;
@@ -999,13 +1011,13 @@
         <h1 class="s-title">Build a <span class="gold">House</span><br/>of Allah.</h1>
         <p class="s-lede">Help us complete our permanent masjid. Every contribution is Sadaqah Jariyah for as long as the masjid stands.</p>
         <div class="goal-card">
-          <div class="donut"><div class="pct"><b>46%</b><small>RAISED</small></div></div>
+          <div class="donut"><div class="pct"><b>41%</b><small>RAISED</small></div></div>
           <div class="goal-info">
             <div class="goal-tag"><span class="chk"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></span> Our Campaign Goal</div>
-            <div class="goal-num">$1,600,000</div>
+            <div class="goal-num">$1,800,000</div>
             <div class="goal-split">
               <div class="raised"><div class="gs-k">Total Raised (incl. pledges)</div><div class="gs-v">$740,000</div></div>
-              <div class="remain"><div class="gs-k">Remaining</div><div class="gs-v">$860,000</div></div>
+              <div class="remain"><div class="gs-k">Remaining</div><div class="gs-v">$1,060,000</div></div>
             </div>
           </div>
         </div>
@@ -1204,11 +1216,20 @@
     <div style="max-width:760px">
       <div class="eyebrow">Donate &amp; Journey With Us</div>
       <h2 class="section-title">Every gift,<br/>an <em>everlasting</em> charity.</h2>
-      <p class="section-lede">Sadaqah Jariyah for as long as the masjid stands. Send your generous donation through Zelle, Venmo, or PayPal. Every contribution funds operations and our new masjid.</p>
+      <p class="section-lede">Sadaqah Jariyah for as long as the masjid stands. Give online through LaunchGood, or send your generous donation through Zelle, Venmo, or PayPal. Every contribution funds operations and our new masjid.</p>
       <div class="donate-quote">
         "Whoever builds a masjid for the sake of Allah, Allah will build for him a house in Paradise."
         <small>Prophet Muhammad &#65018;</small>
       </div>
+    </div>
+
+    <div class="lg-card">
+      <div>
+        <div class="pay-logo">LaunchGood</div>
+        <h3>Build a Masjid, Build a Legacy</h3>
+        <p>Donate online by card, Apple Pay, or Google Pay through our official LaunchGood campaign and earn Sadaqah Jariyah for the new masjid.</p>
+      </div>
+      <a class="lg-btn" href="https://www.launchgood.com/v4/campaign/build_a_masjid_build_a_legacy_earn_sadaqah_jariyah" target="_blank" rel="noopener">Donate on LaunchGood</a>
     </div>
 
     <div class="pay-grid">
