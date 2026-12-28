@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>About | Al-Madina Association, Rosemount</title>
+<meta name="description" content="Al-Madina Association is a masjid in Rosemount, Minnesota, founded in 2010 by seven families. Our history, programs, new masjid project, and contacts.">
+<link rel="icon" type="image/png" href="images/logos/square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --ink:#0F3B2E;
+    --ink-2:#1B5240;
+    --ink-soft:#3A5A50;
+    --cream:#F6F1E6;
+    --cream-2:#EFE7D2;
+    --paper:#FAF7EF;
+    --gold:#C8A45E;
+    --gold-soft:#E0C68A;
+    --mint:#7FD1A8;
+    --rule:rgba(15,59,46,.14);
+    --shadow:0 30px 60px -30px rgba(15,59,46,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Hanken Grotesk", system-ui, sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    letter-spacing:-.006em;
+  }
+  .serif{font-family:"Cormorant Garamond", serif;font-weight:500;letter-spacing:-.005em}
+  .script{font-family:"Marck Script", cursive;font-weight:400}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+  @media (max-width:720px){ .wrap{padding:0 20px} }
+
+  /* ---------- NAV (dark) ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(8,28,22,.96);
+    backdrop-filter:saturate(140%) blur(14px);
+    border-bottom:1px solid rgba(224,198,138,.18);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--cream)}
+  .brand-logo{height:46px;width:auto;border-radius:4px}
+  .brand-name{display:flex;flex-direction:column;line-height:1}
+  .brand-name b{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:22px;letter-spacing:.01em}
+  .brand-name span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(246,241,230,.55);margin-top:4px}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{text-decoration:none;font-size:14px;font-weight:500;color:var(--cream);opacity:.78;transition:opacity .2s}
+  .nav-links a:hover{opacity:1}
+  .nav-cta{
+    background:var(--gold);color:var(--ink);
+    padding:11px 20px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.02em;
+    text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+    transition:transform .2s, background .2s;
+  }
+  .nav-cta:hover{background:var(--gold-soft);transform:translateY(-1px)}
+  .hamburger{display:none;background:none;border:none;color:var(--cream);cursor:pointer;padding:8px}
+  @media (max-width:880px){
+    .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:rgba(8,28,22,.97);flex-direction:column;padding:20px 32px;gap:18px;border-bottom:1px solid rgba(224,198,138,.18)}
+    .nav-links.open{display:flex}
+    .hamburger{display:block}
+    .nav-cta{display:none}
+  }
+  .nav-links a.active{opacity:1;border-bottom:2px solid var(--gold);padding-bottom:2px}
+
+  section{padding:96px 0}
+  @media (max-width:720px){section{padding:64px 0}}
+  .eyebrow{
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--ink-soft);
+    display:inline-flex;align-items:center;gap:14px;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{content:"";width:32px;height:1px;background:var(--gold)}
+  .section-title{
+    font-family:"Cormorant Garamond",serif;
+    font-size:clamp(40px, 5.4vw, 68px);
+    line-height:1.02;letter-spacing:-.012em;
+    margin:0 0 24px;font-weight:500;
+  }
+  .section-title em{font-style:italic;color:var(--ink-soft)}
+  .section-lede{font-size:18px;line-height:1.6;color:var(--ink-soft);max-width:640px;margin:0}
+  h1.section-title{font-size:clamp(44px,6vw,80px)}
+  h2.section-title{font-size:clamp(34px,4.2vw,54px)}
+  .btn{
+    display:inline-block;background:var(--ink);color:var(--cream);text-decoration:none;
+    padding:16px 26px;border-radius:8px;font-weight:700;font-size:14px;transition:background .2s;
+  }
+  .btn:hover{background:var(--ink-2)}
+
+  .mission{background:var(--cream);border-bottom:1px solid var(--rule)}
+
+  .split{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center}
+  .split .section-lede + .section-lede{margin-top:18px}
+  .photo{margin:0;border-radius:6px;overflow:hidden;box-shadow:var(--shadow)}
+  .photo img{width:100%;height:auto}
+  .photo figcaption{padding:12px 16px;background:var(--cream);font-size:13px;color:var(--ink-soft)}
+
+  .programs{background:var(--cream);border-top:1px solid var(--rule)}
+  .program-list{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--rule)}
+  .program-list li{display:grid;grid-template-columns:240px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--rule)}
+  .program-list .when{font-size:14px;font-weight:700;color:var(--ink-soft);padding-top:7px}
+  .program-list h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:28px;line-height:1.15;margin:0 0 6px}
+  .program-list p{margin:0;font-size:16px;line-height:1.6;color:var(--ink-soft);max-width:640px}
+
+  .project{background:var(--ink);color:var(--cream)}
+  .project .eyebrow{color:var(--gold-soft)}
+  .project .section-title em{color:var(--gold-soft)}
+  .project .section-lede{color:rgba(246,241,230,.78)}
+  .project .photo figcaption{background:rgba(8,28,22,.6);color:rgba(246,241,230,.78)}
+  .project .btn{background:var(--gold);color:var(--ink)}
+  .project .btn:hover{background:var(--gold-soft)}
+  .bar{height:10px;border-radius:999px;background:rgba(246,241,230,.14);overflow:hidden;margin:36px 0 18px}
+  .bar span{display:block;height:100%;width:41%;background:var(--gold)}
+  .figures{display:grid;grid-template-columns:repeat(3,auto);gap:24px;justify-content:space-between;margin:0 0 36px}
+  .figures dt{font-size:13px;color:rgba(246,241,230,.7);margin-bottom:4px}
+  .figures dd{margin:0;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:30px;line-height:1.1}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+  @media (max-width:880px){.contact-grid{grid-template-columns:1fr}}
+  .contact-card{
+    border:1px solid var(--rule);border-radius:8px;padding:36px;background:var(--paper);
+  }
+  .contact-card h4{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:28px;margin:0 0 8px}
+  .contact-card p{color:var(--ink-soft);line-height:1.55;margin:0 0 24px}
+  .contact-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+  .contact-list li{display:flex;align-items:center;gap:14px;font-size:14.5px}
+  .contact-list .ico{width:34px;height:34px;border-radius:50%;background:var(--cream);display:grid;place-items:center;color:var(--ink);flex-shrink:0}
+  .map-frame{
+    border-radius:14px;overflow:hidden;
+    aspect-ratio:4/3;background:var(--cream-2);
+    position:relative;border:1px solid var(--rule);
+  }
+  .map-frame iframe{display:block;width:100%;height:100%}
+  .contact-list a{overflow-wrap:anywhere}
+
+  @media (max-width:880px){
+    .split{grid-template-columns:1fr;gap:48px}
+    .program-list li{grid-template-columns:1fr;gap:6px}
+    .program-list .when{padding-top:0}
+  }
+  @media (max-width:480px){.figures{grid-template-columns:1fr;gap:14px}}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:#081C16;color:rgba(246,241,230,.65);padding:80px 0 32px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px;margin-bottom:64px}
+  @media (max-width:880px){.foot-grid{grid-template-columns:1fr 1fr;gap:32px}}
+  footer h5{color:var(--cream);font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 18px;font-weight:600}
+  footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+  footer a{color:rgba(246,241,230,.65);text-decoration:none;font-size:14px;transition:color .2s}
+  footer a:hover{color:var(--cream)}
+  .foot-brand{font-family:"Cormorant Garamond",serif;font-size:32px;color:var(--cream);font-weight:500;margin-bottom:8px}
+  .foot-tag{font-style:italic;color:var(--gold-soft);font-family:"Cormorant Garamond",serif;font-size:18px;margin-bottom:24px}
+  .foot-bottom{padding-top:32px;border-top:1px solid rgba(246,241,230,.08);display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.1em}
+  @media (max-width:880px){.foot-bottom{flex-direction:column;gap:14px;text-align:center}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="images/logos/logo.png" alt="Al-Madina Association Logo">
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="prayerTime.html">Prayer Times</a>
+      <a href="about.html" class="active" aria-current="page">About</a>
+      <a href="index.html#donate">Donate</a>
+      <a href="pages/membership.html">Membership</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="index.html#donate">
+      Donate
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="mission">
+  <div class="wrap">
+    <h1 class="section-title">About <em>Al-Madina</em></h1>
+    <p class="section-lede">Al-Madina Association is a masjid in Rosemount, Minnesota, and a 501(c)(3) nonprofit.</p>
+    <div class="eyebrow" style="margin:44px 0 16px">Our Mission</div>
+    <p class="section-lede" id="mission">To create a nurturing environment where our community can unite in faith, provide youth with Islamic education, strengthen family and community bonds, and build a foundation for a full-time Islamic school, all while offering daily five times prayer.</p>
+  </div>
+</section>
+
+<section id="history">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Our History</div>
+      <h2 class="section-title">Started by <em>seven families</em> in 2010</h2>
+      <p class="section-lede">In 2010, we set out with just seven families to create a masjid where our community could unite, worship, and grow together.</p>
+      <p class="section-lede">Today, we serve daily five-times prayer, host youth programs, and are laying the foundation for a full-time Islamic school.</p>
+    </div>
+    <figure class="photo">
+      <img src="images/slider/newImages/front_face_new_masjid.png" alt="Rendering of the new masjid entrance" width="1503" height="1047">
+      <figcaption>Rendering of the new masjid entrance</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="programs" id="programs">
+  <div class="wrap">
+    <div class="eyebrow">Programs</div>
+    <h2 class="section-title">Prayer, classes, <em>and youth</em></h2>
+    <ul class="program-list">
+      <li><div class="when">Every day</div><div><h3>Five daily prayers</h3><p>Athan and iqamah times are on the <a href="prayerTime.html">prayer calendar</a> and in the <a href="athanplus.html">Athan+ app</a>.</p></div></li>
+      <li><div class="when">Every Friday</div><div><h3>Jumu'ah</h3><p>Starts at 1:15 PM, with iqamah at 1:45 PM.</p></div></li>
+      <li><div class="when">Mondays, after Maghrib</div><div><h3>Fiqh Foundations</h3><p>Comparative Islamic jurisprudence across the four schools, with Mufti Aatif Shah. Open to everyone.</p></div></li>
+      <li><div class="when">Wednesdays, after Maghrib</div><div><h3>Tafsir of the Quran</h3><p>Analytical and thematic study of Surah An-Nisa, with Mufti Aatif Shah. Open to everyone.</p></div></li>
+      <li><div class="when">Ongoing</div><div><h3>Quran classes and youth programs</h3><p>Supported by our <a href="pages/membership.html">members</a>, along with our long-term vision for a full-time Islamic school.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="project" id="new-masjid">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">New Masjid Project</div>
+      <h2 class="section-title">Building our <em>permanent masjid</em></h2>
+      <p class="section-lede">We are raising $1,800,000 to complete our permanent masjid, a legacy for generations to come.</p>
+      <div class="bar" role="img" aria-label="41% of the campaign goal raised"><span></span></div>
+      <dl class="figures">
+        <div><dt>Raised, including pledges</dt><dd>$740,000</dd></div>
+        <div><dt>Remaining</dt><dd>$1,060,000</dd></div>
+        <div><dt>Goal</dt><dd>$1,800,000</dd></div>
+      </dl>
+      <a class="btn" href="https://www.launchgood.com/v4/campaign/build_a_masjid_build_a_legacy_earn_sadaqah_jariyah" target="_blank" rel="noopener">Donate on LaunchGood</a>
+    </div>
+    <figure class="photo">
+      <img src="images/slider/newImages/3.png" alt="Aerial rendering of the new masjid and grounds" width="1672" height="941">
+      <figcaption>Aerial rendering of the new masjid</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <div class="eyebrow">Contacts</div>
+    <h2 class="section-title">Visit or <em>reach us</em></h2>
+    <div class="contact-grid" style="margin-top:40px">
+      <div class="contact-card">
+        <h4>Al-Madina Association</h4>
+        <p>Have a question, need to coordinate an event, or want to connect? We'd love to hear from you.</p>
+        <ul class="contact-list">
+          <li><span class="ico"><i class="fa-solid fa-location-dot"></i></span> 2058 Bonaire Path W, Rosemount, MN 55068</li>
+          <li><span class="ico"><i class="fa-solid fa-envelope"></i></span> <a href="mailto:info@almadinaassociation.org">info@almadinaassociation.org</a></li>
+          <li><span class="ico"><i class="fa-brands fa-whatsapp"></i></span> <a href="https://chat.whatsapp.com/KIYEVrr7ZUl6QsyuYj0jEx" target="_blank" rel="noopener">Join our WhatsApp group</a></li>
+          <li><span class="ico"><i class="fa-brands fa-facebook-f"></i></span> <a href="https://www.facebook.com/ama.rosemount" target="_blank" rel="noopener">Facebook: ama.rosemount</a></li>
+          <li><span class="ico"><i class="fa-brands fa-instagram"></i></span> <a href="https://www.instagram.com/ama.rosemount/" target="_blank" rel="noopener">Instagram: ama.rosemount</a></li>
+        </ul>
+      </div>
+      <div class="map-frame"><iframe title="Map to Al-Madina Association" src="https://www.google.com/maps/embed/v1/place?q=Al+Madina+Association,+Bonaire+Path+West,+Rosemount,+MN,+USA&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8" style="border:0;border-radius:14px;" allowfullscreen="" loading="lazy"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Al-Madina</div>
+        <div class="foot-tag">A masjid for Rosemount.</div>
+        <p style="font-size:14px;line-height:1.6;margin:0;max-width:320px">Established 2010 by seven founding families. A daily masjid, a youth program, and the future home of a full-time Islamic school.</p>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <ul>
+          <li><a href="prayerTime.html">Prayer Times</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#contact">Directions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul>
+          <li><a href="index.html#donate">Donate</a></li>
+          <li><a href="pages/membership.html">Membership</a></li>
+          <li><a href="index.html#donate">New Masjid Fund</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="https://chat.whatsapp.com/KIYEVrr7ZUl6QsyuYj0jEx" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.facebook.com/ama.rosemount" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/ama.rosemount/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="athanplus.html">Athan+ App</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 AL-MADINA ASSOCIATION</span>
+      <span>AL-MADINA ASSOCIATION, 501(c)(3) nonprofit, EIN 27-5231239</span>
+      <span>ROSEMOUNT &middot; MINNESOTA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('hamburger').addEventListener('click', function(){
+  document.getElementById('navLinks').classList.toggle('open');
+});
+</script>
+</body>
+</html>
