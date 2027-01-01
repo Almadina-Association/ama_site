@@ -280,9 +280,11 @@ body.cursor-hidden { cursor: none; }
   letter-spacing: 1px;
 }
 #slide-eid .eid-rsvp-qr {
-  margin-top: 16px;
+  margin: 16px 0;
 }
 #slide-eid .eid-rsvp-qr canvas {
+  width: min(21vw, 40vh);
+  height: auto;
   border-radius: 10px;
   background: #fff;
   padding: 8px;
@@ -1406,7 +1408,30 @@ body.cursor-hidden { cursor: none; }
   </div>
 </div>
 
-<!-- ═══════════════ SLIDE — EID DINNER EVENT ═══════════════ -->
+<!-- ═══════════════ SLIDE — FUNDRAISER DINNER (uses the #slide-eid event styles; removed after DINNER_END) ═══════════════ -->
+<div class="slide" id="slide-eid">
+  <div class="s-content">
+    <div class="eid-card">
+      <div class="eid-left">
+        <div class="eid-eyebrow">You're Invited</div>
+        <h2 class="eid-title">New Masjid<br><em>Fundraiser Dinner</em></h2>
+        <div class="eid-details">
+          <div class="eid-detail-row"><i class="fas fa-calendar-day"></i><div><div class="eid-dl">Date</div><div class="eid-dv">Friday, January 22, 2027</div></div></div>
+          <div class="eid-detail-row"><i class="fas fa-clock"></i><div><div class="eid-dl">Time</div><div class="eid-dv">6:00 PM</div></div></div>
+          <div class="eid-detail-row"><i class="fas fa-location-dot"></i><div><div class="eid-dl">Place</div><div class="eid-dv">Rosemount Community Center</div></div></div>
+        </div>
+      </div>
+      <div class="eid-right">
+        <div class="eid-rsvp-box">
+          <div class="eid-rsvp-title">Scan to RSVP</div>
+          <div class="eid-rsvp-qr"><canvas id="qr-rsvp"></canvas></div>
+          <div class="eid-rsvp-link">tinyurl.com/ama-fundraiser</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- ═══════════════ SLIDE 2 — RESOURCES (Calendar + App) ═══════════════ -->
 <div class="slide" id="slide-resources">
   <div class="s-content">
@@ -1619,6 +1644,7 @@ body.cursor-hidden { cursor: none; }
   <div class="dot" data-s="2"></div>
   <div class="dot" data-s="3"></div>
   <div class="dot" data-s="4"></div>
+  <div class="dot" data-s="5"></div>
 </div>
 </div>
 
@@ -1633,6 +1659,8 @@ const DON_URL = 'https://linktr.ee/almadina.association';
 const CAL_URL = 'https://almadinaassociation.org/prayerTime.html';
 const APP_URL = 'https://almadinaassociation.org/athanplus.html';
 const WA_URL = 'https://chat.whatsapp.com/KIYEVrr7ZUl6QsyuYj0jEx';
+const RSVP_URL = 'https://tinyurl.com/ama-fundraiser';
+const DINNER_END = Date.parse('2027-01-23T00:00:00-06:00');
 const RAISED = 740000, GOAL = 1800000;
 
 const MSGS = [
@@ -1794,6 +1822,10 @@ function buildRes(){
   new QRious({element:document.getElementById('qr-app'),value:APP_URL,size:300,foreground:'#0b1d14',background:'#fff',level:'H'});
 }
 
+function buildDinner(){
+  new QRious({element:document.getElementById('qr-rsvp'),value:RSVP_URL,size:400,foreground:'#0b1d14',background:'#fff',level:'H'});
+}
+
 /* Donation */
 let pieAnimated = false;
 function buildDon(){
@@ -1827,19 +1859,28 @@ function animatePie(){
 /* Events — flyers now handled via CSS transitions on .active class */
 
 /* Slideshow */
-let ci=0;const sls=document.querySelectorAll('.slide'),dts=document.querySelectorAll('.dot');
+let ci=0;const sls=[...document.querySelectorAll('.slide')],dts=[...document.querySelectorAll('.dot')];
 let tmr;
+// The TV stays open for days, so the slide has to drop out of a running slideshow, not only on page load.
+function dropPastDinner(){
+  const i=sls.findIndex(s=>s.id==='slide-eid');
+  if(i<0||i===ci||Date.now()<DINNER_END) return;
+  sls.splice(i,1)[0].remove();
+  dts.pop().remove();
+  if(ci>i) ci--;
+  dts.forEach((d,n)=>d.classList.toggle('on',n===ci));
+}
 function go(i){
-  const prev=ci;
-  sls[prev].classList.remove('active');
-  sls[prev].classList.add('exiting');
+  const prev=ci,prevSlide=sls[prev];
+  prevSlide.classList.remove('active');
+  prevSlide.classList.add('exiting');
   dts[prev].classList.remove('on');
   ci=i%sls.length;
   sls[ci].classList.add('active');
   dts[ci].classList.add('on');
   if(sls[ci].id==='slide-donation'){pieAnimated=false;animatePie();}
   updateIqBar();
-  setTimeout(()=>{sls[prev].classList.remove('exiting');},700);
+  setTimeout(()=>{prevSlide.classList.remove('exiting');},700);
 }
 function nx(){go(ci+1);}
 function st(){tmr=setInterval(nx,SLIDE_MS);}
@@ -2007,6 +2048,9 @@ function init(){
   // Slides 2, 3 & 4
   buildRes();
   buildDon();
+  buildDinner();
+  dropPastDinner();
+  setInterval(dropPastDinner, 10000);
   /* flyers are static HTML now */
 
   // Slideshow
